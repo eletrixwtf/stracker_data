@@ -116,12 +116,12 @@
     "name": "Outland"
   },
   {
-    "appid": 91310,
-    "name": "Dead Island"
-  },
-  {
     "appid": 31280,
     "name": "Poker Night at the Inventory (2010 Original Version)"
+  },
+  {
+    "appid": 91310,
+    "name": "Dead Island"
   },
   {
     "appid": 252150,
@@ -744,12 +744,12 @@
     "name": "Glass Wing"
   },
   {
-    "appid": 310450,
-    "name": "Steel & Steam: Episode 1"
-  },
-  {
     "appid": 315060,
     "name": "Bloop Reloaded"
+  },
+  {
+    "appid": 310450,
+    "name": "Steel & Steam: Episode 1"
   },
   {
     "appid": 399100,
@@ -1024,12 +1024,12 @@
     "name": "Deus Ex: Human Revolution - The Missing Link"
   },
   {
-    "appid": 301480,
-    "name": "GEARCRACK Arena"
-  },
-  {
     "appid": 216110,
     "name": "Tiny Troopers"
+  },
+  {
+    "appid": 301480,
+    "name": "GEARCRACK Arena"
   },
   {
     "appid": 102500,
@@ -1252,12 +1252,12 @@
     "name": "Keen Dreams"
   },
   {
-    "appid": 255920,
-    "name": "The 7th Guest"
-  },
-  {
     "appid": 836620,
     "name": "Black Desert (Retired)"
+  },
+  {
+    "appid": 255920,
+    "name": "The 7th Guest"
   },
   {
     "appid": 24670,
@@ -1368,12 +1368,12 @@
     "name": "Attractio"
   },
   {
-    "appid": 92210,
-    "name": "Hitogata Happa"
-  },
-  {
     "appid": 45750,
     "name": "Lost Planet 2"
+  },
+  {
+    "appid": 92210,
+    "name": "Hitogata Happa"
   },
   {
     "appid": 333740,
@@ -1592,12 +1592,12 @@
     "name": "Material Girl"
   },
   {
-    "appid": 1089350,
-    "name": "NBA 2K20"
-  },
-  {
     "appid": 404620,
     "name": "The Political Machine 2016"
+  },
+  {
+    "appid": 1089350,
+    "name": "NBA 2K20"
   },
   {
     "appid": 337180,
@@ -2216,12 +2216,12 @@
     "name": "The Girl on the Train"
   },
   {
-    "appid": 795100,
-    "name": "Friday the 13th: Killer Puzzle"
-  },
-  {
     "appid": 349790,
     "name": "Galaxy of Pen & Paper"
+  },
+  {
+    "appid": 795100,
+    "name": "Friday the 13th: Killer Puzzle"
   },
   {
     "appid": 340120,
@@ -3224,12 +3224,12 @@
     "name": "Football Manager 2020"
   },
   {
-    "appid": 346800,
-    "name": "Damnation City of Death"
-  },
-  {
     "appid": 33900,
     "name": "Arma 2"
+  },
+  {
+    "appid": 346800,
+    "name": "Damnation City of Death"
   },
   {
     "appid": 437220,
@@ -3504,12 +3504,12 @@
     "name": "NekoChan Hero - Collection"
   },
   {
-    "appid": 338930,
-    "name": "TRANSFORMERS: Devastation"
-  },
-  {
     "appid": 514930,
     "name": "Super Hop 'N' Bop ULTRA"
+  },
+  {
+    "appid": 338930,
+    "name": "TRANSFORMERS: Devastation"
   },
   {
     "appid": 398970,
@@ -3652,12 +3652,12 @@
     "name": "Songs of Araiah: Re-Mastered Edition"
   },
   {
-    "appid": 27330,
-    "name": "Blacklight: Tango Down"
-  },
-  {
     "appid": 2338770,
     "name": "NBA 2K24"
+  },
+  {
+    "appid": 27330,
+    "name": "Blacklight: Tango Down"
   },
   {
     "appid": 24640,
@@ -3840,12 +3840,12 @@
     "name": "Harald"
   },
   {
-    "appid": 291480,
-    "name": "Warface: Clutch"
-  },
-  {
     "appid": 236470,
     "name": "PAC-MAN MUSEUM"
+  },
+  {
+    "appid": 291480,
+    "name": "Warface: Clutch"
   },
   {
     "appid": 1138080,
@@ -3892,12 +3892,12 @@
     "name": "Omega Strike"
   },
   {
-    "appid": 621050,
-    "name": "Crazy Veggies"
-  },
-  {
     "appid": 1271140,
     "name": "HUMANKIND™ - Closed Beta"
+  },
+  {
+    "appid": 621050,
+    "name": "Crazy Veggies"
   },
   {
     "appid": 360730,
@@ -3956,16 +3956,16 @@
     "name": "Dead Alliance™"
   },
   {
+    "appid": 2180530,
+    "name": "Ragnarok: Fallen Legends"
+  },
+  {
     "appid": 682290,
     "name": "Zeus' Battlegrounds"
   },
   {
     "appid": 691060,
     "name": "Orphan's Treasure"
-  },
-  {
-    "appid": 2180530,
-    "name": "Ragnarok: Fallen Legends"
   },
   {
     "appid": 585630,
@@ -4192,6 +4192,10 @@
     "name": "Longboard Stunts and Tricks"
   },
   {
+    "appid": 70200,
+    "name": "Governor of Poker 2"
+  },
+  {
     "appid": 3220,
     "name": "SpaceForce: Rogue Universe"
   },
@@ -4202,10 +4206,6 @@
   {
     "appid": 929330,
     "name": "Defending Camelot"
-  },
-  {
-    "appid": 70200,
-    "name": "Governor of Poker 2"
   },
   {
     "appid": 319550,
@@ -4284,12 +4284,12 @@
     "name": "Bus Tycoon ND (Night and Day)"
   },
   {
-    "appid": 1301210,
-    "name": "Knockout City™"
-  },
-  {
     "appid": 977650,
     "name": "DwarfHeim"
+  },
+  {
+    "appid": 1301210,
+    "name": "Knockout City™"
   },
   {
     "appid": 204760,
@@ -4524,12 +4524,12 @@
     "name": "Steam Bandits: Outpost"
   },
   {
-    "appid": 471710,
-    "name": "Rec Room"
-  },
-  {
     "appid": 210390,
     "name": "Adam's Venture Episode 2: Solomon's Secret"
+  },
+  {
+    "appid": 471710,
+    "name": "Rec Room"
   },
   {
     "appid": 979600,
@@ -4860,12 +4860,12 @@
     "name": "Ecchi memory game"
   },
   {
-    "appid": 211120,
-    "name": "The Political Machine"
-  },
-  {
     "appid": 49470,
     "name": "Magic: The Gathering — Duels of the Planeswalkers 2012"
+  },
+  {
+    "appid": 211120,
+    "name": "The Political Machine"
   },
   {
     "appid": 844310,
@@ -5052,10 +5052,6 @@
     "name": "Motor Rock"
   },
   {
-    "appid": 364470,
-    "name": "The Elder Scrolls: Legends"
-  },
-  {
     "appid": 17080,
     "name": "Tribes: Ascend"
   },
@@ -5066,6 +5062,10 @@
   {
     "appid": 755790,
     "name": "Ring of Elysium"
+  },
+  {
+    "appid": 364470,
+    "name": "The Elder Scrolls: Legends"
   },
   {
     "appid": 488680,
@@ -5296,16 +5296,16 @@
     "name": "Office Racer"
   },
   {
+    "appid": 1134570,
+    "name": "F1 2021"
+  },
+  {
     "appid": 204960,
     "name": "Magical Drop V"
   },
   {
     "appid": 603720,
     "name": "There's Poop In My Soup: Pooping with Friends"
-  },
-  {
-    "appid": 1134570,
-    "name": "F1 2021"
   },
   {
     "appid": 461040,
@@ -5316,12 +5316,12 @@
     "name": "Helicopter Flight Simulator"
   },
   {
-    "appid": 1961460,
-    "name": "Project Playtime"
-  },
-  {
     "appid": 228560,
     "name": "Teenage Mutant Ninja Turtles: Out of the Shadows"
+  },
+  {
+    "appid": 1961460,
+    "name": "Project Playtime"
   },
   {
     "appid": 243140,
@@ -5640,16 +5640,16 @@
     "name": "City of the Shroud"
   },
   {
-    "appid": 355840,
-    "name": "Survarium"
-  },
-  {
     "appid": 1447580,
     "name": "ココロクローバー パート2/Kokoro Clover Part2"
   },
   {
     "appid": 820750,
     "name": "Cryptocurrency Clicker"
+  },
+  {
+    "appid": 355840,
+    "name": "Survarium"
   },
   {
     "appid": 813240,
@@ -5824,20 +5824,20 @@
     "name": "Max Payne (RU)"
   },
   {
-    "appid": 21600,
-    "name": "Age of Booty"
-  },
-  {
     "appid": 3527930,
     "name": "Sex Adventures - Incest Family - Episode 4"
   },
   {
-    "appid": 556820,
-    "name": "Warbands: Bushido"
+    "appid": 21600,
+    "name": "Age of Booty"
   },
   {
     "appid": 527270,
     "name": "Atelier Sophie: The Alchemist of the Mysterious Book"
+  },
+  {
+    "appid": 556820,
+    "name": "Warbands: Bushido"
   },
   {
     "appid": 3530760,
@@ -5852,12 +5852,12 @@
     "name": "Dungeon Raider"
   },
   {
-    "appid": 2484110,
-    "name": "FINAL FANTASY VII EVER CRISIS"
-  },
-  {
     "appid": 987020,
     "name": "DRONE The Game"
+  },
+  {
+    "appid": 2484110,
+    "name": "FINAL FANTASY VII EVER CRISIS"
   },
   {
     "appid": 291090,
@@ -6012,12 +6012,12 @@
     "name": "Toy Road Constructor"
   },
   {
-    "appid": 1031140,
-    "name": "Warhammer Horus Heresy: Legions"
-  },
-  {
     "appid": 63950,
     "name": "IL-2 Sturmovik: Cliffs of Dover"
+  },
+  {
+    "appid": 1031140,
+    "name": "Warhammer Horus Heresy: Legions"
   },
   {
     "appid": 364260,
@@ -6080,6 +6080,10 @@
     "name": "Sex Adventures - Incest Family - Episode 6"
   },
   {
+    "appid": 3596630,
+    "name": "Sex Adventures - Naughty Sisters - Episode 7"
+  },
+  {
     "appid": 697020,
     "name": "Until None Remain VR"
   },
@@ -6090,10 +6094,6 @@
   {
     "appid": 365750,
     "name": "Rugby World Cup 2015"
-  },
-  {
-    "appid": 3596630,
-    "name": "Sex Adventures - Naughty Sisters - Episode 7"
   },
   {
     "appid": 280620,
@@ -6112,16 +6112,16 @@
     "name": "Soko Match"
   },
   {
+    "appid": 268420,
+    "name": "Aura Kingdom"
+  },
+  {
     "appid": 548450,
     "name": "Foreveracers"
   },
   {
     "appid": 323610,
     "name": "911: First Responders"
-  },
-  {
-    "appid": 268420,
-    "name": "Aura Kingdom"
   },
   {
     "appid": 415890,
@@ -6132,16 +6132,8 @@
     "name": "Fortune's Run"
   },
   {
-    "appid": 414530,
-    "name": "Skyforge"
-  },
-  {
     "appid": 722210,
     "name": "Smart Cube"
-  },
-  {
-    "appid": 869760,
-    "name": "Stoneshard: Prologue"
   },
   {
     "appid": 476360,
@@ -6166,6 +6158,14 @@
   {
     "appid": 858950,
     "name": "Rabbit and the moon"
+  },
+  {
+    "appid": 414530,
+    "name": "Skyforge"
+  },
+  {
+    "appid": 869760,
+    "name": "Stoneshard: Prologue"
   },
   {
     "appid": 561120,
@@ -6240,12 +6240,12 @@
     "name": "NeonBall"
   },
   {
-    "appid": 442810,
-    "name": "UFO Online: Invasion"
-  },
-  {
     "appid": 712790,
     "name": "Crimson Memories"
+  },
+  {
+    "appid": 442810,
+    "name": "UFO Online: Invasion"
   },
   {
     "appid": 3053510,
@@ -6612,12 +6612,12 @@
     "name": "Jumpix Jump"
   },
   {
-    "appid": 214630,
-    "name": "Call of Duty: Black Ops - OSX"
+    "appid": 573680,
+    "name": "Real Farm"
   },
   {
-    "appid": 2428770,
-    "name": "Die in the Dungeon: Origins"
+    "appid": 214630,
+    "name": "Call of Duty: Black Ops - OSX"
   },
   {
     "appid": 625000,
@@ -6628,16 +6628,16 @@
     "name": "NASCAR '14"
   },
   {
-    "appid": 573680,
-    "name": "Real Farm"
-  },
-  {
     "appid": 1226470,
     "name": "Shadow Arena"
   },
   {
     "appid": 630140,
     "name": "Sky Clash: Lords of Clans 3D"
+  },
+  {
+    "appid": 2428770,
+    "name": "Die in the Dungeon: Origins"
   },
   {
     "appid": 505220,
@@ -6656,12 +6656,12 @@
     "name": "Occupy Mars: Prologue"
   },
   {
-    "appid": 840260,
-    "name": "Endless World Idle RPG"
-  },
-  {
     "appid": 1909220,
     "name": "Movie Quest"
+  },
+  {
+    "appid": 840260,
+    "name": "Endless World Idle RPG"
   },
   {
     "appid": 338540,
@@ -6680,6 +6680,10 @@
     "name": "Drip Drip"
   },
   {
+    "appid": 3654730,
+    "name": "Interactive Sex - Twin Sisters Incest BDSM"
+  },
+  {
     "appid": 933710,
     "name": "Iron Ladies 2048"
   },
@@ -6690,10 +6694,6 @@
   {
     "appid": 1188680,
     "name": "The Political Machine 2020"
-  },
-  {
-    "appid": 3654730,
-    "name": "Interactive Sex - Twin Sisters Incest BDSM"
   },
   {
     "appid": 885170,
@@ -6768,10 +6768,6 @@
     "name": "Paintball War"
   },
   {
-    "appid": 1283700,
-    "name": "SUPERVIVE"
-  },
-  {
     "appid": 1730310,
     "name": "The Lonely Helmet"
   },
@@ -6780,12 +6776,16 @@
     "name": "Sex Adventures - Incest Family - Episode 9"
   },
   {
-    "appid": 996470,
-    "name": "eFootball PES 2020"
-  },
-  {
     "appid": 2641470,
     "name": "Spectre Divide"
+  },
+  {
+    "appid": 1283700,
+    "name": "SUPERVIVE"
+  },
+  {
+    "appid": 996470,
+    "name": "eFootball PES 2020"
   },
   {
     "appid": 415270,
@@ -6880,16 +6880,16 @@
     "name": "Edge of War"
   },
   {
-    "appid": 2651330,
-    "name": "Intravenous 2: Mercenarism"
-  },
-  {
     "appid": 734380,
     "name": "Sacrament"
   },
   {
     "appid": 2003310,
     "name": "Wallpaper Alive"
+  },
+  {
+    "appid": 2651330,
+    "name": "Intravenous 2: Mercenarism"
   },
   {
     "appid": 776610,
@@ -6940,6 +6940,10 @@
     "name": "XP Girls"
   },
   {
+    "appid": 3663960,
+    "name": "Sex Adventures - Naughty Sisters - Episode 9"
+  },
+  {
     "appid": 217860,
     "name": "Special Forces: Team X"
   },
@@ -6956,8 +6960,8 @@
     "name": "Iron Conflict"
   },
   {
-    "appid": 3663960,
-    "name": "Sex Adventures - Naughty Sisters - Episode 9"
+    "appid": 750050,
+    "name": "Diesel Brothers: Truck Building Simulator"
   },
   {
     "appid": 607460,
@@ -6974,10 +6978,6 @@
   {
     "appid": 21760,
     "name": "World in Conflict"
-  },
-  {
-    "appid": 750050,
-    "name": "Diesel Brothers: Truck Building Simulator"
   },
   {
     "appid": 872820,
@@ -7232,6 +7232,10 @@
     "name": "Truck World: Driving School"
   },
   {
+    "appid": 1816670,
+    "name": "GUNDAM EVOLUTION"
+  },
+  {
     "appid": 2204230,
     "name": "MineSweeper Tetris"
   },
@@ -7242,6 +7246,10 @@
   {
     "appid": 1458420,
     "name": "Nightfall"
+  },
+  {
+    "appid": 1591680,
+    "name": "Open Mod"
   },
   {
     "appid": 944110,
@@ -7256,16 +7264,8 @@
     "name": "来人 LIGHTWORKERS"
   },
   {
-    "appid": 1816670,
-    "name": "GUNDAM EVOLUTION"
-  },
-  {
     "appid": 1748310,
     "name": "Octofight Escape"
-  },
-  {
-    "appid": 1591680,
-    "name": "Open Mod"
   },
   {
     "appid": 637960,
@@ -7376,16 +7376,16 @@
     "name": "Granny's Grantastic Granventure"
   },
   {
-    "appid": 3008200,
-    "name": "PAPERHEAD EP0"
-  },
-  {
     "appid": 958790,
     "name": "Big Breezy Boat"
   },
   {
     "appid": 3707580,
     "name": "Interactive Sex - Incest Daughters - Episode 2"
+  },
+  {
+    "appid": 3008200,
+    "name": "PAPERHEAD EP0"
   },
   {
     "appid": 999730,
@@ -7464,10 +7464,6 @@
     "name": "Oasis VR"
   },
   {
-    "appid": 2479830,
-    "name": "The Braves"
-  },
-  {
     "appid": 10430,
     "name": "Universe at War: Earth Assault"
   },
@@ -7486,6 +7482,10 @@
   {
     "appid": 421600,
     "name": "Ray Gigant"
+  },
+  {
+    "appid": 2479830,
+    "name": "The Braves"
   },
   {
     "appid": 765290,
@@ -7518,10 +7518,6 @@
   {
     "appid": 250200,
     "name": "Cabela's African Adventures"
-  },
-  {
-    "appid": 1209040,
-    "name": "Cyber Hunter"
   },
   {
     "appid": 1904310,
@@ -7558,6 +7554,10 @@
   {
     "appid": 2676770,
     "name": "Basketball Grand Slam 2024"
+  },
+  {
+    "appid": 1209040,
+    "name": "Cyber Hunter"
   },
   {
     "appid": 608580,
@@ -7616,10 +7616,6 @@
     "name": "Tetris for Two"
   },
   {
-    "appid": 2305790,
-    "name": "1v1.LOL"
-  },
-  {
     "appid": 1227260,
     "name": "Alder's Blood: Prologue"
   },
@@ -7630,6 +7626,10 @@
   {
     "appid": 1008080,
     "name": "SYNCED"
+  },
+  {
+    "appid": 2305790,
+    "name": "1v1.LOL"
   },
   {
     "appid": 349720,
@@ -7704,6 +7704,10 @@
     "name": "Arena of Trophies"
   },
   {
+    "appid": 3684170,
+    "name": "Interactive Sex - Futanari Incest - Episode 1"
+  },
+  {
     "appid": 436820,
     "name": "Waltz of the Wizard (Legacy demo)"
   },
@@ -7714,10 +7718,6 @@
   {
     "appid": 2108330,
     "name": "F1® 23"
-  },
-  {
-    "appid": 3684170,
-    "name": "Interactive Sex - Futanari Incest - Episode 1"
   },
   {
     "appid": 536950,
@@ -7860,10 +7860,6 @@
     "name": "Storybook Brawl"
   },
   {
-    "appid": 2658710,
-    "name": "Tinkerlands: A Shipwrecked Adventure"
-  },
-  {
     "appid": 2361400,
     "name": "HEAVEN SEEKER Prologue"
   },
@@ -7882,6 +7878,10 @@
   {
     "appid": 1261960,
     "name": "STRIKERS 1945"
+  },
+  {
+    "appid": 2658710,
+    "name": "Tinkerlands: A Shipwrecked Adventure"
   },
   {
     "appid": 2350180,
@@ -8228,10 +8228,6 @@
     "name": "World of Swordia"
   },
   {
-    "appid": 583740,
-    "name": "AVATARIKA"
-  },
-  {
     "appid": 2789420,
     "name": "Escape from Ever After: Onboarding"
   },
@@ -8256,10 +8252,6 @@
     "name": "StrangerZ"
   },
   {
-    "appid": 1375740,
-    "name": "surviv.io - 2D Battle Royale"
-  },
-  {
     "appid": 2613400,
     "name": "Taxi Rush"
   },
@@ -8268,8 +8260,16 @@
     "name": "Accident On the Simple Rd"
   },
   {
+    "appid": 583740,
+    "name": "AVATARIKA"
+  },
+  {
     "appid": 1918080,
     "name": "Path Of Destruction"
+  },
+  {
+    "appid": 1375740,
+    "name": "surviv.io - 2D Battle Royale"
   },
   {
     "appid": 562840,
@@ -8392,10 +8392,6 @@
     "name": "Countersnipe"
   },
   {
-    "appid": 2448970,
-    "name": "Dungeonborne"
-  },
-  {
     "appid": 623280,
     "name": "Dungeons & Dragons: Dark Alliance"
   },
@@ -8410,6 +8406,10 @@
   {
     "appid": 47540,
     "name": "Puzzle Quest 2"
+  },
+  {
+    "appid": 2448970,
+    "name": "Dungeonborne"
   },
   {
     "appid": 1628750,
@@ -8472,10 +8472,6 @@
     "name": "Retro Classix: Joe & Mac Returns"
   },
   {
-    "appid": 1519310,
-    "name": "AI Dungeon"
-  },
-  {
     "appid": 1792450,
     "name": "Lolita Creator"
   },
@@ -8490,6 +8486,10 @@
   {
     "appid": 206740,
     "name": "Who Wants To Be A Millionaire? Special Editions"
+  },
+  {
+    "appid": 1519310,
+    "name": "AI Dungeon"
   },
   {
     "appid": 258700,
@@ -8560,16 +8560,16 @@
     "name": "Duke Nukem Forever"
   },
   {
-    "appid": 678030,
-    "name": "FAST & FURIOUS CROSSROADS"
-  },
-  {
     "appid": 860570,
     "name": "Music Producer"
   },
   {
     "appid": 505700,
     "name": "Anyland"
+  },
+  {
+    "appid": 678030,
+    "name": "FAST & FURIOUS CROSSROADS"
   },
   {
     "appid": 593340,
@@ -8624,16 +8624,16 @@
     "name": "Miniturn"
   },
   {
+    "appid": 921060,
+    "name": "Modern Combat 5"
+  },
+  {
     "appid": 2479720,
     "name": "斗牌魂"
   },
   {
     "appid": 1098400,
     "name": "Deck Defenders"
-  },
-  {
-    "appid": 921060,
-    "name": "Modern Combat 5"
   },
   {
     "appid": 421910,
@@ -8700,10 +8700,6 @@
     "name": "Singaria"
   },
   {
-    "appid": 630100,
-    "name": "SoulWorker"
-  },
-  {
     "appid": 315660,
     "name": "Trainz: A New Era"
   },
@@ -8738,6 +8734,10 @@
   {
     "appid": 672190,
     "name": "Remnants of a Beautiful Day (2012)"
+  },
+  {
+    "appid": 630100,
+    "name": "SoulWorker"
   },
   {
     "appid": 898940,
@@ -8780,10 +8780,6 @@
     "name": "Nyheim"
   },
   {
-    "appid": 2347110,
-    "name": "Quasimorph: End of Dream"
-  },
-  {
     "appid": 860190,
     "name": "Vietcong"
   },
@@ -8806,6 +8802,10 @@
   {
     "appid": 3054340,
     "name": "Ocean Playground"
+  },
+  {
+    "appid": 2347110,
+    "name": "Quasimorph: End of Dream"
   },
   {
     "appid": 2098650,
@@ -8876,10 +8876,6 @@
     "name": "Caribbean Legend: Sandbox"
   },
   {
-    "appid": 893520,
-    "name": "CreativeDestruction"
-  },
-  {
     "appid": 34000,
     "name": "Football Manager 2010"
   },
@@ -8898,6 +8894,10 @@
   {
     "appid": 376110,
     "name": "Black Island"
+  },
+  {
+    "appid": 893520,
+    "name": "CreativeDestruction"
   },
   {
     "appid": 2060080,
@@ -8952,16 +8952,16 @@
     "name": "Purple War"
   },
   {
+    "appid": 51100,
+    "name": "Tactical Intervention"
+  },
+  {
     "appid": 2363270,
     "name": "darkside"
   },
   {
     "appid": 771580,
     "name": "Mad World MMO"
-  },
-  {
-    "appid": 51100,
-    "name": "Tactical Intervention"
   },
   {
     "appid": 1668170,
@@ -9020,10 +9020,6 @@
     "name": "Drunk Or Dead 2: Prologue"
   },
   {
-    "appid": 723780,
-    "name": "Modern Combat Versus"
-  },
-  {
     "appid": 876330,
     "name": "Revelation Online"
   },
@@ -9042,6 +9038,10 @@
   {
     "appid": 1829340,
     "name": "命运边际"
+  },
+  {
+    "appid": 723780,
+    "name": "Modern Combat Versus"
   },
   {
     "appid": 823730,
@@ -9336,6 +9336,10 @@
     "name": "Beacon Patrol: First Horizons"
   },
   {
+    "appid": 209870,
+    "name": "Blacklight: Retribution"
+  },
+  {
     "appid": 1998140,
     "name": "Bud Farm Idle Tycoon"
   },
@@ -9374,10 +9378,6 @@
   {
     "appid": 316390,
     "name": "Anomaly Zone"
-  },
-  {
-    "appid": 209870,
-    "name": "Blacklight: Retribution"
   },
   {
     "appid": 693050,
@@ -9876,10 +9876,6 @@
     "name": "Carnage Racing"
   },
   {
-    "appid": 2836280,
-    "name": "CASE: Online"
-  },
-  {
     "appid": 1173950,
     "name": "Debugger 3.16 // Recoded // Despair of the Developer Edition"
   },
@@ -9896,16 +9892,16 @@
     "name": "Not So Middle Ages"
   },
   {
-    "appid": 390670,
-    "name": "Steel Ocean"
-  },
-  {
     "appid": 937210,
     "name": "МЫЛО УРОНИЛ"
   },
   {
     "appid": 1026060,
     "name": "Brutal Games"
+  },
+  {
+    "appid": 2836280,
+    "name": "CASE: Online"
   },
   {
     "appid": 3056060,
@@ -9922,6 +9918,10 @@
   {
     "appid": 1777930,
     "name": "School Trip"
+  },
+  {
+    "appid": 390670,
+    "name": "Steel Ocean"
   },
   {
     "appid": 1274540,
@@ -10076,10 +10076,6 @@
     "name": "Miami Hotel Simulator Prologue"
   },
   {
-    "appid": 1044200,
-    "name": "Wasteland Survival"
-  },
-  {
     "appid": 2549130,
     "name": "ASURAJANG"
   },
@@ -10100,6 +10096,10 @@
     "name": "Skylands"
   },
   {
+    "appid": 1044200,
+    "name": "Wasteland Survival"
+  },
+  {
     "appid": 3315400,
     "name": "Forest Heroes: Prologue"
   },
@@ -10114,6 +10114,10 @@
   {
     "appid": 2577640,
     "name": "Multi Turret Academy: Prologue"
+  },
+  {
+    "appid": 1897130,
+    "name": "MythBusters: The First Experiment"
   },
   {
     "appid": 1145100,
@@ -10140,10 +10144,6 @@
     "name": "Clicker Heroes 2"
   },
   {
-    "appid": 1897130,
-    "name": "MythBusters: The First Experiment"
-  },
-  {
     "appid": 1097310,
     "name": "Night Sing"
   },
@@ -10158,6 +10158,10 @@
   {
     "appid": 2202990,
     "name": "万仙萌"
+  },
+  {
+    "appid": 349700,
+    "name": "Aftermath"
   },
   {
     "appid": 2668680,
@@ -10198,10 +10202,6 @@
   {
     "appid": 755940,
     "name": "6-in-1 IQ Scale Bundle"
-  },
-  {
-    "appid": 349700,
-    "name": "Aftermath"
   },
   {
     "appid": 3388130,
@@ -10480,6 +10480,10 @@
     "name": "Cosmic Royale"
   },
   {
+    "appid": 831980,
+    "name": "Out of the Park Baseball 20"
+  },
+  {
     "appid": 821290,
     "name": "RUNE II: Decapitation Edition"
   },
@@ -10506,10 +10510,6 @@
   {
     "appid": 2359850,
     "name": "Mega City Police: Prelude"
-  },
-  {
-    "appid": 831980,
-    "name": "Out of the Park Baseball 20"
   },
   {
     "appid": 1455660,
@@ -10552,6 +10552,10 @@
     "name": "Dig to the Stars"
   },
   {
+    "appid": 3470970,
+    "name": "Interactive Sex - Incest Sister"
+  },
+  {
     "appid": 3398790,
     "name": "Interactive Sex - Incest Twins"
   },
@@ -10584,10 +10588,6 @@
     "name": "Delivery Express"
   },
   {
-    "appid": 3470970,
-    "name": "Interactive Sex - Incest Sister"
-  },
-  {
     "appid": 2925450,
     "name": "Letter Lancers: Prologue"
   },
@@ -10610,6 +10610,10 @@
   {
     "appid": 1442910,
     "name": "Reign Of Dwarf"
+  },
+  {
+    "appid": 3487130,
+    "name": "Sex Adventures - Naughty Sisters - Episode 3"
   },
   {
     "appid": 2417360,
@@ -10656,6 +10660,10 @@
     "name": "Crown Claimer"
   },
   {
+    "appid": 1202950,
+    "name": "GROUND BRANCH CTE (Community Test Environment)"
+  },
+  {
     "appid": 2980560,
     "name": "Last Dissent : Lockdown - Day 0"
   },
@@ -10672,10 +10680,6 @@
     "name": "Sex Adventures - Incest Family - Episode 2"
   },
   {
-    "appid": 3487130,
-    "name": "Sex Adventures - Naughty Sisters - Episode 3"
-  },
-  {
     "appid": 19930,
     "name": "The Settlers: Rise of an Empire Gold Edition"
   },
@@ -10690,10 +10694,6 @@
   {
     "appid": 1179220,
     "name": "Gaijin Troubles"
-  },
-  {
-    "appid": 1202950,
-    "name": "GROUND BRANCH CTE (Community Test Environment)"
   },
   {
     "appid": 1558840,
@@ -11104,10 +11104,6 @@
     "name": "Sandwalkers: The Fourteenth Caravan"
   },
   {
-    "appid": 2661100,
-    "name": "The Braves: Beginning"
-  },
-  {
     "appid": 884220,
     "name": "VR Cops"
   },
@@ -11134,6 +11130,10 @@
   {
     "appid": 386010,
     "name": "Steambirds Alliance"
+  },
+  {
+    "appid": 2661100,
+    "name": "The Braves: Beginning"
   },
   {
     "appid": 3506030,
@@ -11192,10 +11192,6 @@
     "name": "Lacey's Wardrobe"
   },
   {
-    "appid": 2771200,
-    "name": "M.O.O.D.S.: Prologue"
-  },
-  {
     "appid": 531530,
     "name": "POLYGOD"
   },
@@ -11242,6 +11238,10 @@
   {
     "appid": 3338570,
     "name": "Legion Defense"
+  },
+  {
+    "appid": 2771200,
+    "name": "M.O.O.D.S.: Prologue"
   },
   {
     "appid": 927120,
@@ -11400,6 +11400,10 @@
     "name": "异能都市"
   },
   {
+    "appid": 325630,
+    "name": "Arms Dealer"
+  },
+  {
     "appid": 1518750,
     "name": "Conquest of Empires"
   },
@@ -11438,10 +11442,6 @@
   {
     "appid": 2423530,
     "name": "Untamed Tactics: The Beginning"
-  },
-  {
-    "appid": 325630,
-    "name": "Arms Dealer"
   },
   {
     "appid": 299860,
@@ -11488,10 +11488,6 @@
     "name": "Somnium Space"
   },
   {
-    "appid": 1599760,
-    "name": "Tiny Heroes 2"
-  },
-  {
     "appid": 3386890,
     "name": "灵剑奇缘"
   },
@@ -11520,6 +11516,10 @@
     "name": "Monster Girl Dormitory"
   },
   {
+    "appid": 1599760,
+    "name": "Tiny Heroes 2"
+  },
+  {
     "appid": 2841350,
     "name": "Age of Water: The First Voyage"
   },
@@ -11530,6 +11530,10 @@
   {
     "appid": 2143180,
     "name": "HideTime"
+  },
+  {
+    "appid": 3454440,
+    "name": "Interactive Sex - Incest Twins - Bath"
   },
   {
     "appid": 3075350,
@@ -11552,6 +11556,10 @@
     "name": "The Misfits"
   },
   {
+    "appid": 243870,
+    "name": "Tom Clancy's Ghost Recon Phantoms - NA"
+  },
+  {
     "appid": 1739970,
     "name": "AFK Summoner"
   },
@@ -11568,10 +11576,6 @@
     "name": "Sky Rhythm"
   },
   {
-    "appid": 243870,
-    "name": "Tom Clancy's Ghost Recon Phantoms - NA"
-  },
-  {
     "appid": 1385300,
     "name": "Eternal Quest"
   },
@@ -11582,10 +11586,6 @@
   {
     "appid": 3016170,
     "name": "Insects Awaken Prologue"
-  },
-  {
-    "appid": 3454440,
-    "name": "Interactive Sex - Incest Twins - Bath"
   },
   {
     "appid": 717200,
@@ -11628,6 +11628,10 @@
     "name": "Hellwatch: Prelude"
   },
   {
+    "appid": 227920,
+    "name": "Risk"
+  },
+  {
     "appid": 2511270,
     "name": "Does It Stack?"
   },
@@ -11644,10 +11648,6 @@
     "name": "Rebel!: Prologue"
   },
   {
-    "appid": 227920,
-    "name": "Risk"
-  },
-  {
     "appid": 2156450,
     "name": "Sweety kitty"
   },
@@ -11662,6 +11662,10 @@
   {
     "appid": 2947890,
     "name": "Guardians of the Sanctree: Early Birds"
+  },
+  {
+    "appid": 439350,
+    "name": "Kritika:REBOOT"
   },
   {
     "appid": 2769360,
@@ -11682,10 +11686,6 @@
   {
     "appid": 1991020,
     "name": "Karagon: Prelude"
-  },
-  {
-    "appid": 439350,
-    "name": "Kritika:REBOOT"
   },
   {
     "appid": 419000,
@@ -11976,10 +11976,6 @@
     "name": "Code Red"
   },
   {
-    "appid": 3099020,
-    "name": "Fast Food Simulator: Prologue"
-  },
-  {
     "appid": 1278670,
     "name": "Mindframe Arena"
   },
@@ -11998,6 +11994,10 @@
   {
     "appid": 1477530,
     "name": "VALIANT TACTICS EX"
+  },
+  {
+    "appid": 3099020,
+    "name": "Fast Food Simulator: Prologue"
   },
   {
     "appid": 1339500,
@@ -12580,10 +12580,6 @@
     "name": "New Home: Medieval Village"
   },
   {
-    "appid": 1094710,
-    "name": "Royal Crown"
-  },
-  {
     "appid": 1084630,
     "name": "Sacred Sword Princesses"
   },
@@ -12622,6 +12618,10 @@
   {
     "appid": 3591550,
     "name": "Hunter Roulette"
+  },
+  {
+    "appid": 1094710,
+    "name": "Royal Crown"
   },
   {
     "appid": 462950,
@@ -12684,10 +12684,6 @@
     "name": "Elestrals Clash!"
   },
   {
-    "appid": 3422800,
-    "name": "Idle Airport CEO"
-  },
-  {
     "appid": 1754460,
     "name": "QUESTER"
   },
@@ -12722,6 +12718,10 @@
   {
     "appid": 2435760,
     "name": "Grand Emprise: Prologue"
+  },
+  {
+    "appid": 3422800,
+    "name": "Idle Airport CEO"
   },
   {
     "appid": 861920,
@@ -13272,10 +13272,6 @@
     "name": "Deflector: Specimen Zero"
   },
   {
-    "appid": 915580,
-    "name": "Dungeon Hunter Champions"
-  },
-  {
     "appid": 1441880,
     "name": "NEO 2045"
   },
@@ -13290,6 +13286,10 @@
   {
     "appid": 3596390,
     "name": "Dragon-Slaying War God"
+  },
+  {
+    "appid": 915580,
+    "name": "Dungeon Hunter Champions"
   },
   {
     "appid": 369400,
@@ -13644,10 +13644,6 @@
     "name": "DragonFang - Drahn's Mystery Dungeon"
   },
   {
-    "appid": 982510,
-    "name": "Dungeon Hunter 5"
-  },
-  {
     "appid": 1834340,
     "name": "Unmetaverse"
   },
@@ -13658,6 +13654,10 @@
   {
     "appid": 1418630,
     "name": "Dread Hunger"
+  },
+  {
+    "appid": 982510,
+    "name": "Dungeon Hunter 5"
   },
   {
     "appid": 15230,
@@ -15012,10 +15012,6 @@
     "name": "家园/HOME"
   },
   {
-    "appid": 410380,
-    "name": "HEX: Shards of Fate"
-  },
-  {
     "appid": 1603190,
     "name": "Long Ago: A Puzzle Tale - Demo Version"
   },
@@ -15042,6 +15038,10 @@
   {
     "appid": 319730,
     "name": "Granado Espada"
+  },
+  {
+    "appid": 410380,
+    "name": "HEX: Shards of Fate"
   },
   {
     "appid": 906200,
@@ -16024,10 +16024,6 @@
     "name": "Chess, but..."
   },
   {
-    "appid": 921940,
-    "name": "Icarus Online"
-  },
-  {
     "appid": 575110,
     "name": "Magic Lantern"
   },
@@ -16078,6 +16074,10 @@
   {
     "appid": 1361790,
     "name": "HYPERBOLIC Arcade Trading"
+  },
+  {
+    "appid": 921940,
+    "name": "Icarus Online"
   },
   {
     "appid": 1540560,
@@ -16132,6 +16132,10 @@
     "name": "Dofus"
   },
   {
+    "appid": 245350,
+    "name": "Metro Last Light JP"
+  },
+  {
     "appid": 1828890,
     "name": "Murder of the Bear lake"
   },
@@ -16174,10 +16178,6 @@
   {
     "appid": 12630,
     "name": "Legend: Hand of God"
-  },
-  {
-    "appid": 245350,
-    "name": "Metro Last Light JP"
   },
   {
     "appid": 330760,
@@ -16404,6 +16404,10 @@
     "name": "Oneirogen"
   },
   {
+    "appid": 3105890,
+    "name": "PIONER"
+  },
+  {
     "appid": 1169690,
     "name": "Shadowplay: Metropolis Foe"
   },
@@ -16446,10 +16450,6 @@
   {
     "appid": 805110,
     "name": "P.A.S."
-  },
-  {
-    "appid": 3105890,
-    "name": "PIONER"
   },
   {
     "appid": 1881370,
@@ -16544,6 +16544,10 @@
     "name": "Poisoned Path"
   },
   {
+    "appid": 461870,
+    "name": "Police Simulator: Patrol Duty"
+  },
+  {
     "appid": 1126420,
     "name": "REMOTE LIFE"
   },
@@ -16578,10 +16582,6 @@
   {
     "appid": 2100210,
     "name": "LEGENO SLAYER"
-  },
-  {
-    "appid": 461870,
-    "name": "Police Simulator: Patrol Duty"
   },
   {
     "appid": 1287290,
@@ -17636,10 +17636,6 @@
     "name": "Make a Killing"
   },
   {
-    "appid": 1025580,
-    "name": "Vainglory"
-  },
-  {
     "appid": 1096300,
     "name": "九霄缳神记"
   },
@@ -17670,6 +17666,10 @@
   {
     "appid": 1117200,
     "name": "Redemption's Guild"
+  },
+  {
+    "appid": 1025580,
+    "name": "Vainglory"
   },
   {
     "appid": 399660,
@@ -18280,6 +18280,10 @@
     "name": "YEOLLEB Warrior"
   },
   {
+    "appid": 240220,
+    "name": "Dead Island Riptide JP"
+  },
+  {
     "appid": 1193570,
     "name": "Drawkanoid: Review Breaker"
   },
@@ -18318,10 +18322,6 @@
   {
     "appid": 1476290,
     "name": "Welcome To Graystone"
-  },
-  {
-    "appid": 240220,
-    "name": "Dead Island Riptide JP"
   },
   {
     "appid": 38240,
@@ -20760,6 +20760,10 @@
     "name": "Forbidden Z"
   },
   {
+    "appid": 36270,
+    "name": "Granny in Paradise"
+  },
+  {
     "appid": 1699530,
     "name": "HIDEAWAY"
   },
@@ -20790,10 +20794,6 @@
   {
     "appid": 36290,
     "name": "Super Granny 4"
-  },
-  {
-    "appid": 36270,
-    "name": "Super Granny Collection"
   },
   {
     "appid": 1039580,
@@ -21048,6 +21048,10 @@
     "name": "神王之王者之心"
   },
   {
+    "appid": 3543170,
+    "name": "Animal Match"
+  },
+  {
     "appid": 259570,
     "name": "Eden Star"
   },
@@ -21096,10 +21100,6 @@
     "name": "Anderson"
   },
   {
-    "appid": 3543170,
-    "name": "Animal Match"
-  },
-  {
     "appid": 12550,
     "name": "Are You Smarter than a 5th Grader?"
   },
@@ -21146,6 +21146,10 @@
   {
     "appid": 994880,
     "name": "淫魔ネムのChuChu精液探検記"
+  },
+  {
+    "appid": 1059220,
+    "name": "'83"
   },
   {
     "appid": 2750480,
@@ -21214,10 +21218,6 @@
   {
     "appid": 1232410,
     "name": "孙美琪疑案 第二季"
-  },
-  {
-    "appid": 1059220,
-    "name": "'83"
   },
   {
     "appid": 1282330,
@@ -21433,7 +21433,7 @@
   },
   {
     "appid": 36130,
-    "name": "Tradewinds Caravans + Odyssey Pack"
+    "name": "Tradewinds Caravans"
   },
   {
     "appid": 36140,
@@ -23404,6 +23404,10 @@
     "name": "Sin Bearers Tactics"
   },
   {
+    "appid": 1753730,
+    "name": "The 8 Sins: New Hell Order"
+  },
+  {
     "appid": 4080880,
     "name": "The Cave Exit"
   },
@@ -23944,10 +23948,6 @@
     "name": "SpaceExcavators"
   },
   {
-    "appid": 1753730,
-    "name": "The 8 Sins: New Hell Order"
-  },
-  {
     "appid": 760760,
     "name": "The Crew 2 - Open Beta"
   },
@@ -24202,6 +24202,10 @@
   {
     "appid": 2385520,
     "name": "Inverse"
+  },
+  {
+    "appid": 1970400,
+    "name": "Master of War: Rule of Power"
   },
   {
     "appid": 1372220,
@@ -24908,6 +24912,10 @@
     "name": "Crazy World VR"
   },
   {
+    "appid": 1815660,
+    "name": "Dungeons Of Honor"
+  },
+  {
     "appid": 39260,
     "name": "FINAL FANTASY XI: Ultimate Collection - Abyssea Edition"
   },
@@ -24934,10 +24942,6 @@
   {
     "appid": 223530,
     "name": "Left 4 Dead 2 Beta"
-  },
-  {
-    "appid": 1970400,
-    "name": "Master of War: Rule of Power"
   },
   {
     "appid": 2743020,
@@ -25026,10 +25030,6 @@
   {
     "appid": 1227740,
     "name": "Draught Kraft"
-  },
-  {
-    "appid": 1815660,
-    "name": "Dungeons Of Honor"
   },
   {
     "appid": 987040,
@@ -25976,6 +25976,10 @@
     "name": "Your Personality Test"
   },
   {
+    "appid": 4052980,
+    "name": "Aion - Part 1 : Return to Palace"
+  },
+  {
     "appid": 2381950,
     "name": "Card Age"
   },
@@ -26024,12 +26028,20 @@
     "name": "Math RTS"
   },
   {
+    "appid": 3698670,
+    "name": "My name is..."
+  },
+  {
     "appid": 4681400,
     "name": "Nova Fighter"
   },
   {
     "appid": 3928060,
     "name": "Robinsons Simulations World"
+  },
+  {
+    "appid": 2208680,
+    "name": "Senorita El Chupacabra"
   },
   {
     "appid": 3878020,
@@ -26544,20 +26556,12 @@
     "name": "MOMENTUM"
   },
   {
-    "appid": 3698670,
-    "name": "My name is..."
-  },
-  {
     "appid": 743140,
     "name": "Pillars of Eternity II: Deadfire - Closed Beta"
   },
   {
     "appid": 1148040,
     "name": "polyfuru feat. ASANO RURI / ポリフる feat. 朝ノ瑠璃"
-  },
-  {
-    "appid": 2208680,
-    "name": "Senorita El Chupacabra"
   },
   {
     "appid": 1718760,
@@ -26570,10 +26574,6 @@
   {
     "appid": 1910750,
     "name": "TIME TO HUNT"
-  },
-  {
-    "appid": 4052980,
-    "name": "Aion - Part 1 : Return to Palace"
   },
   {
     "appid": 2409270,
@@ -27164,6 +27164,10 @@
     "name": "Super Boba - Pachinko Cafe"
   },
   {
+    "appid": 1598590,
+    "name": "此刻探索中"
+  },
+  {
     "appid": 971130,
     "name": "Anubis' Challenge"
   },
@@ -27258,6 +27262,10 @@
   {
     "appid": 248250,
     "name": "Survive"
+  },
+  {
+    "appid": 1869990,
+    "name": "Survivor Day"
   },
   {
     "appid": 21080,
@@ -27512,10 +27520,6 @@
     "name": "Zero spring episode 1 Japanese version"
   },
   {
-    "appid": 1598590,
-    "name": "此刻探索中"
-  },
-  {
     "appid": 3001070,
     "name": "逐鹿问鼎：君王成长计划/Strive for power:King Growth Program"
   },
@@ -27710,10 +27714,6 @@
   {
     "appid": 2072070,
     "name": "RPG Plus - Virtual Tabletop"
-  },
-  {
-    "appid": 1869990,
-    "name": "Survivor Day"
   },
   {
     "appid": 1563190,
@@ -28840,6 +28840,10 @@
     "name": "Lost: Via Domus"
   },
   {
+    "appid": 2229670,
+    "name": "Lucy´s World"
+  },
+  {
     "appid": 21610,
     "name": "MotoGP 08"
   },
@@ -29098,10 +29102,6 @@
   {
     "appid": 3270440,
     "name": "Lewd Family"
-  },
-  {
-    "appid": 2229670,
-    "name": "Lucy´s World"
   },
   {
     "appid": 3240020,
@@ -30066,6 +30066,10 @@
   {
     "appid": 1455890,
     "name": "Darklight: Origin"
+  },
+  {
+    "appid": 3540720,
+    "name": "Dopdop Online"
   },
   {
     "appid": 3964960,
